@@ -15,7 +15,7 @@
 # We use a base image that already includes Node.JS and a minimal set of packages required to run Puppeteer (without
 # packaging Puppeteer itself – we install the right version of Puppeteer later using yarn). Also install libraries
 # required for hardware acceleration.
-FROM satantime/puppeteer-node:24.11.0-bullseye-slim AS base
+FROM satantime/puppeteer-node:24.11.0-bookworm-slim AS base
 
 RUN : \
     && apt-get update \
